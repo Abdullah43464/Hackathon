@@ -49,6 +49,15 @@ body{
     cursor:pointer;
     margin-left: 20px;
 }
+.btn{
+    background:#007bff;
+    color:#fff;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-left: 20px;
+}
 #btn{
     width: 160px;
     height: 40px;
