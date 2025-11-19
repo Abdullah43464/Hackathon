@@ -40,7 +40,7 @@ body{
 .para{
     margin-left: 120px;
 }
-.btn{
+.btn-sign-up{
     background:#007bff;
     color:#fff;
     border:none;
@@ -498,7 +498,7 @@ h1{
     .para{
         visibility: hidden;
     }
-    .btn{
+    .btn-sign-up{
         visibility: hidden;
     }
     .icon{
